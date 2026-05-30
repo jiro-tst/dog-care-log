@@ -503,6 +503,119 @@
         box-shadow: 0 0 25px rgba(0, 0, 0, 0.04);
       }
     }
+    .calendar-card {
+      background: var(--card);
+      border-radius: 22px;
+      padding: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .calendar-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .calendar-month {
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+    }
+
+    .calendar-weekday {
+      text-align: center;
+      font-size: 11px;
+      color: var(--sub);
+      font-weight: 700;
+      padding-bottom: 4px;
+    }
+
+    .calendar-cell {
+      min-height: 54px;
+      background: #faf9f5;
+      border-radius: 12px;
+      padding: 6px 4px;
+    }
+
+    .calendar-cell.empty-cell {
+      background: transparent;
+    }
+
+    .calendar-cell.today {
+      outline: 2px solid var(--main-soft);
+      background: #ffffff;
+    }
+
+    .calendar-cell.has-plan {
+      background: #edf6ef;
+    }
+
+    .calendar-date {
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .calendar-dots {
+      display: flex;
+      justify-content: center;
+      gap: 4px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+
+    .calendar-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--main);
+      display: inline-block;
+    }
+
+    .calendar-agenda {
+      margin-top: 14px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .calendar-agenda-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      background: #faf9f5;
+      border-radius: 13px;
+      padding: 10px 12px;
+    }
+
+    .calendar-agenda-left {
+      min-width: 0;
+    }
+
+    .calendar-agenda-title {
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .calendar-agenda-meta {
+      font-size: 12px;
+      color: var(--sub);
+      margin-top: 2px;
+    }
+
+    .calendar-empty-note {
+      margin-top: 14px;
+      text-align: center;
+      color: var(--sub);
+      font-size: 13px;
+    }
   </style>
 </head>
 
